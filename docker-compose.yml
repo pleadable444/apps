@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  discord-bot:
+    build: .
+    container_name: discord-apply-bot
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - NODE_ENV=production
